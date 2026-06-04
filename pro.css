@@ -1,0 +1,104 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 15px;
+    border: 1px solid black;
+}
+
+.main {
+    .a1 {
+        border: 2px solid black;
+        width: fit-content;
+        border-radius: 12px;
+        justify-content: center;
+        display: flex;
+        margin-left: 600px;
+        margin-top: 30px;
+    }
+
+    .a {
+
+
+        .a2 {
+            text-align: center;
+            font-weight: bolder;
+            font-size: 50px;
+        }
+
+        .a3 {
+            text-align: center;
+            font-weight: bolder;
+            font-size: 50px;
+        }
+
+        .a5 {
+            text-align: center;
+            font-weight: bolder;
+            font-size: 50px;
+        }
+    }
+
+    .b1 {
+        width: fit-content;
+        border: 1px solid black;
+        margin-left: 550px;
+        padding: 15px;
+    }
+
+    .middle {
+        border: 1px solid black;
+        width: fit-content;
+        margin-left: 630px;
+        margin-top: 30px;
+        align-items: center;
+
+        .btn {
+            border: 2px solid black;
+            padding: 10px;
+            padding-left: 30px;
+            padding-right: 30px;
+            border-radius: 10px;
+            background-color: blueviolet;
+            color: white;
+        }
+
+        .middle1 {
+            p {
+                text-align: center;
+            }
+        }
+       
+
+    }
+}
+
+ .box{
+            display: flex;
+           
+            justify-content: space-evenly;
+            margin-top: 30px;
+            .box1{
+               border: 1px solid black;
+               border-radius: 10px;
+               
+            }
+            .box2{
+                 border: 1px solid black;
+                 border-radius: 10px;
+            }
+            .box3{
+                  border: 1px solid black;
+                  border-radius: 10px;
+            }
+        }
+
+body{
+    background-color: rgb(13, 2, 24);
+    color: white;
+}
